@@ -47,4 +47,4 @@ Specialization: Data Science and Machine Learning
 ## 📫 Contact
 
 - GitHub: [@MarkoRoskar](https://github.com/MarkoRoskar)
-- LinkedIn: [@MarkoRoskar]((https://www.linkedin.com/in/marko-ro%C5%A1kar-822821441/))
+- LinkedIn: [@MarkoRoskar](https://www.linkedin.com/in/marko-ro%C5%A1kar-822821441/)
